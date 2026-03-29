@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phương pháp Đối tượng Tiêu điểm - Khai phá Sáng tạo</title>
+    <meta name="description" content="Khám phá phương pháp tư duy sáng tạo Đối tượng Tiêu điểm, giúp sinh viên cải tiến và đột phá ý tưởng một cách hiệu quả.">
+    
+    <!-- Google Fonts: Be Vietnam Pro cho tiếng Việt mượt mà -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- THÔNG BÁO HOẶC NÚT LÊN ĐẦU TRANG -->
+    <button id="backToTopBtn" title="Lên đầu trang" aria-label="Lên đầu trang"><i class="fas fa-chevron-up"></i></button>
+
+    <!-- TRÌNH ĐƠN (NAVIGATION) -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <i class="fa-solid fa-lightbulb"></i> Tiêu Điểm Sáng Tạo
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#intro" class="nav-link">Giới thiệu</a></li>
+                <li><a href="#concepts" class="nav-link">Khái niệm</a></li>
+                <li><a href="#process" class="nav-link">Quy trình</a></li>
+                <li><a href="#examples" class="nav-link">Ví dụ</a></li>
+                <li><a href="#explore" class="nav-link">Khai phá</a></li>
+                <li><a href="#benefits" class="nav-link">Lợi ích</a></li>
+                <li><a href="#application" class="nav-link">Ứng dụng</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section id="hero" class="hero-section fade-in">
+            <div class="hero-content">
+                <div class="hero-badge">Mindset Dành Cho Sinh Viên 🎓</div>
+                <h1 class="hero-title">Phương pháp <br><span class="highlight">Đối tượng Tiêu điểm</span></h1>
+                <p class="hero-subtitle">Chìa khóa khai phá sự sáng tạo vô hạn. Học cách kết nối những ý tưởng tưởng chừng như không liên quan để tạo ra những giải pháp đột phá.</p>
+                <div class="hero-buttons">
+                    <a href="#intro" class="btn btn-primary">Khám phá ngay <i class="fas fa-arrow-right"></i></a>
+                    <a href="#process" class="btn btn-secondary">Xem quy trình</a>
+                </div>
+            </div>
+            <div class="hero-illustration">
+                <i class="fa-solid fa-brain floating-icon icon-large"></i>
+                <i class="fa-solid fa-bolt floating-icon icon-small bolt1"></i>
+                <i class="fa-solid fa-magnifying-glass floating-icon icon-small glass1"></i>
+            </div>
+        </section>
+
+        <!-- 2. PHẦN GIỚI THIỆU -->
+        <section id="intro" class="section fade-in">
+            <div class="container section-split">
+                <div class="split-content">
+                    <h2 class="section-title">Phương pháp này là gì? <i class="fa-regular fa-circle-question title-icon"></i></h2>
+                    <p class="section-text">
+                        <strong>Phương pháp Đối tượng Tiêu điểm (Focal Object Method)</strong> là một kỹ thuật tư duy sáng tạo mạnh mẽ. Đôi khi, chúng ta bị mắc kẹt vào <i>"lối mòn tư duy"</i> - cứ suy nghĩ theo những khuôn mẫu cũ kỹ, cứng nhắc.
+                    </p>
+                    <p class="section-text">
+                        Phương pháp này giúp "đánh lừa" bộ não. Bằng cách chọn ngẫu nhiên các đối tượng hoàn toàn không liên quan, sau đó "chuyển giao" hoặc "ép" đặc điểm của chúng vào vấn đề bạn đang gặp phải, những ý tưởng mới lạ và độc đáo sẽ bất ngờ nảy sinh.
+                    </p>
+                </div>
+                <div class="split-image">
+                    <div class="abstract-card">
+                        <i class="fa-solid fa-wand-magic-sparkles shine-icon"></i>
+                        <h3>Công thức sáng tạo</h3>
+                        <p>Đối tượng A <i class="fa-solid fa-plus"></i> Đặc điểm B <i class="fa-solid fa-arrow-right"></i> <strong>Sản phẩm đột phá C</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. KHÁI NIỆM CỐT LÕI -->
+        <section id="concepts" class="section bg-light fade-in">
+            <div class="container text-center">
+                <h2 class="section-title">Nguồn gốc & Khái niệm cốt lõi <i class="fa-solid fa-book-open title-icon"></i></h2>
+                <div class="cards-grid">
+                    <div class="concept-card card">
+                        <div class="card-icon"><i class="fa-solid fa-users-rectangle"></i></div>
+                        <h3>Nguồn gốc lịch sử</h3>
+                        <p>Kỹ thuật này ban đầu được giáo sư <strong>F. Kunze</strong> sáng tạo ra vào năm 1923, và sau đó được chuyên gia về sáng tạo <strong>Charles Whiting</strong> hệ thống hóa lại và đặt tên vào những năm 1950.</p>
+                    </div>
+                    <div class="concept-card card">
+                        <div class="card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                        <h3>Ý tưởng cốt lõi</h3>
+                        <p>Cốt lõi nằm ở việc <strong>"Chuyển giao dấu hiệu"</strong>. Một đặc điểm của một vật thể ngẫu nhiên (chẳng hạn như mùi hương của hoa) có thể được vay mượn để gắn vào một vật thể hoàn toàn khô khan (như chiếc bóng đèn).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. QUY TRÌNH 6 BƯỚC -->
+        <section id="process" class="section fade-in">
+            <div class="container">
+                <h2 class="section-title text-center">Quy trình 6 bước thực hành <i class="fa-solid fa-shoe-prints title-icon"></i></h2>
+                <p class="text-center subtitle-text">Một lộ trình rõ ràng giúp bạn đi từ bế tắc đến một "rổ" ý tưởng sáng tạo.</p>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot">1</div>
+                        <div class="timeline-content card">
+                            <h3>Xác định Đối tượng Cần cải tiến</h3>
+                            <p>Chọn ra đối tượng, sản phẩm hoặc vấn đề cốt lõi mà nhóm bạn muốn nâng cấp hoặc cần tìm ra giải pháp mới.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-dot">2</div>
+                        <div class="timeline-content card">
+                            <h3>Xác định Mục tiêu Cải tiến</h3>
+                            <p>Trả lời câu hỏi: Bạn muốn phần nào tốt hơn? Nhanh hơn? Đẹp hơn? Dễ sử dụng hơn?</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot">3</div>
+                        <div class="timeline-content card">
+                            <h3>Chọn Đối tượng Ngẫu nhiên</h3>
+                            <p>Chọn ra 1-3 vật thể, hiện tượng <strong>hoàn toàn ngẫu nhiên</strong> (Ví dụ: Từ điển, bông hoa, cơn bão, con mèo) và tuyệt đối không liên quan đến vấn đề.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-dot">4</div>
+                        <div class="timeline-content card">
+                            <h3>Liệt kê Đặc điểm của Đối tượng Ngẫu nhiên</h3>
+                            <p>Quan sát các Đối tượng Ngẫu nhiên và gạch đầu dòng những tính chất, đặc điểm vật lý hay chức năng nổi bật của chúng.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot">5</div>
+                        <div class="timeline-content card">
+                            <h3>Lắp ráp Đặc điểm vào Đối tượng Góc</h3>
+                            <p>Trộn lẫn hoặc "ép" trực tiếp các đặc tính (ở bước 4) vào Đối tượng Cần cải tiến (ở bước 1). Đừng sợ những kết hợp vô lý lúc này!</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-dot">6</div>
+                        <div class="timeline-content card">
+                            <h3>Đánh giá và Chắt lọc Ý tưởng</h3>
+                            <p>Phân tích các ý tưởng "lai tạo" được sinh ra. Bỏ đi những điều hoàn toàn bất khả thi, giữ lại những ý tưởng tiềm năng và phát triển thành giải pháp thực tế.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tip Box -->
+                <div class="tip-box highlight-box mt-4 text-center">
+                    <i class="fa-solid fa-stopwatch tip-icon"></i>
+                    <div>
+                        <h4>Mẹo Nhanh (Timebox):</h4>
+                        <p>Chỉ nên dành khoảng <strong>10–15 phút</strong> cho quy trình này để tạo áp lực cho bộ não bật ra ý tưởng ngẫu hứng nhất mà không bị rào cản từ tư duy logic quá mức.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. VÍ DỤ MINH HỌA -->
+        <section id="examples" class="section bg-light fade-in">
+            <div class="container">
+                <h2 class="section-title text-center">Ví dụ Case Study: Cải tiến Điện thoại <i class="fa-solid fa-mobile-screen-button title-icon"></i></h2>
+                <div class="example-container">
+                    <div class="base-object box-shadow text-center">
+                        <i class="fa-solid fa-mobile fa-3x icon-blue"></i>
+                        <h3>Điện thoại (Đối tượng góc)</h3>
+                        <p>Cần thêm tính năng mới, độc đáo hơn.</p>
+                    </div>
+                    
+                    <div class="arrows-down">
+                        <i class="fa-solid fa-arrows-down-to-people fa-2x"></i>
+                    </div>
+
+                    <div class="random-objects">
+                        <div class="r-obj card hover-up text-center">
+                            <i class="fa-solid fa-globe fa-2x icon-purple"></i>
+                            <h4>Mạng Internet</h4>
+                            <ul class="text-left">
+                                <li>Kết nối rộng lớn</li>
+                                <li>Kho dữ liệu vô tận</li>
+                                <li class="res-idea"><i class="fa-solid fa-arrow-right"></i> Điện thoại + Internet = <strong>Smartphone có kết nối 4G/Wifi (iPhone 1)</strong></li>
+                            </ul>
+                        </div>
+                        <div class="r-obj card hover-up text-center">
+                            <i class="fa-solid fa-fan fa-2x icon-blue"></i>
+                            <h4>Quạt gió</h4>
+                            <ul class="text-left">
+                                <li>Làm mát, xoay tròn</li>
+                                <li>Có cánh quạt</li>
+                                <li class="res-idea"><i class="fa-solid fa-arrow-right"></i> Điện thoại + Quạt = <strong>Điện thoại chơi game trang bị tản nhiệt buồng hơi siêu mát</strong></li>
+                            </ul>
+                        </div>
+                        <div class="r-obj card hover-up text-center">
+                            <i class="fa-brands fa-pagelines fa-2x icon-green"></i>
+                            <h4>Hoa hồng</h4>
+                            <ul class="text-left">
+                                <li>Thơm, đẹp, đổi màu</li>
+                                <li>Cánh mỏng</li>
+                                <li class="res-idea"><i class="fa-solid fa-arrow-right"></i> Điện thoại + Hoa hồng = <strong>Mặt lưng kính đổi màu theo góc nhìn (Gradient) có mùi hương thơm nhẹ</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. KHAI PHÁ Ý TƯỞNG -->
+        <section id="explore" class="section fade-in">
+            <div class="container text-center">
+                <h2 class="section-title">Các Không Gian Khai Phá <i class="fa-solid fa-compass title-icon"></i></h2>
+                <p class="subtitle-text">Khi áp dụng phương pháp, hãy chia nhỏ góc nhìn của bạn thay vì chỉ tập trung vào một mặt.</p>
+                <div class="grid-4">
+                    <div class="card p-3">
+                        <i class="fa-solid fa-pen-nib fa-2x mb-2 icon-primary"></i>
+                        <h3>Thiết kế Vật lý</h3>
+                        <p>Hình dáng, màu sắc, chất liệu có thể lấy từ đối tượng khác. Ví dụ: Thiết kế máy tính bọc bằng vật liệu Tre thân thiện môi trường.</p>
+                    </div>
+                    <div class="card p-3">
+                        <i class="fa-solid fa-eye fa-2x mb-2 icon-primary"></i>
+                        <h3>Trải nghiệm Cảm quan</h3>
+                        <p>Xúc giác, âm thanh, mùi hương. Ví dụ: Thẻ ngân hàng có âm thanh "Click" riêng khi quẹt thẻ giống như đồ xé dán.</p>
+                    </div>
+                    <div class="card p-3">
+                        <i class="fa-solid fa-microchip fa-2x mb-2 icon-primary"></i>
+                        <h3>Tính năng & Công nghệ</h3>
+                        <p>Bổ sung chức năng mới. Ví dụ: Balo tự tích hợp sạc pin mặt trời như vệ tinh vệ trụ.</p>
+                    </div>
+                    <div class="card p-3">
+                        <i class="fa-solid fa-heart fa-2x mb-2 icon-primary"></i>
+                        <h3>Tiện ích Cảm xúc</h3>
+                        <p>Kết nối với người dùng sâu sắc hơn. Ví dụ: Ứng dụng thiền định với hiệu ứng nhắc nhở êm dịu như một tiếng suông chuông gió.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. TẠI SAO PHƯƠNG PHÁP NÀY HIỆU QUẢ -->
+        <section id="benefits" class="section bg-light fade-in">
+            <div class="container section-split reverse">
+                <div class="split-content">
+                    <h2 class="section-title">Tại sao lại làm tốt đến vậy? <i class="fa-solid fa-circle-check title-icon"></i></h2>
+                    <ul class="benefit-list">
+                        <li>
+                            <i class="fa-solid fa-hammer list-icon"></i>
+                            <div>
+                                <strong>Phá vỡ Định kiến (Lối mòn)</strong>
+                                <p>Sự ngẫu nhiên phá hủy các mối liên kết cũ mèm mà não bộ hay đi theo lối mòn.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-brain list-icon"></i>
+                            <div>
+                                <strong>Kích thích Liên tưởng Tổ hợp</strong>
+                                <p>Bắt buộc bộ não thực hiện động tác "kết dính" hai mẫu thông tin tưởng chừng khác biệt lại.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-boxes-stacked list-icon"></i>
+                            <div>
+                                <strong>Gia tăng Đa dạng Ý Tưởng</strong>
+                                <p>1 đối tượng góc x 3 đối tượng ngẫu nhiên = hàng chục tính năng hoàn toàn mới có thể liệt kê.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-layer-group list-icon"></i>
+                            <div>
+                                <strong>Ứng Dụng Đa Ngành</strong>
+                                <p>Có thể dùng để cải tiến sản phẩm công nghệ, content marketing, cấu trúc bài văn, quản lý thời gian...</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="split-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop" alt="Biểu đồ hiệu suất và suy nghĩ sáng tạo" class="rounded-img shadow-lg" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. BÀI HỌC MỞ RỘNG -->
+        <section id="lessons" class="section fade-in">
+            <div class="container text-center">
+                <h2 class="section-title">Bài học Mở rộng: Tư Duy Thay Đổi Khái Niệm <i class="fa-solid fa-road title-icon"></i></h2>
+                <div class="lesson-blocks">
+                    <div class="lesson-card card text-left d-flex">
+                        <div class="icon-wrap bg-gradient-purple"><i class="fa-solid fa-horse"></i> <i class="fa-solid fa-arrow-right"></i> <i class="fa-solid fa-car"></i></div>
+                        <div>
+                            <h3>Từ Xe ngựa đến Ô tô</h3>
+                            <p>Ngày trước, khi muốn đi nhanh hơn, thay vì lai tạo ra "những con ngựa khỏe hơn", Henry Ford đã kết hợp chiếc xe kéo và khái niệm "động cơ cơ khí" của nhà máy, tạo nên Ô tô hoàn toàn phá vỡ khái niệm cũ.</p>
+                        </div>
+                    </div>
+                    <div class="lesson-card card text-left d-flex mt-3">
+                        <div class="icon-wrap bg-gradient-blue"><i class="fa-solid fa-tty"></i> <i class="fa-solid fa-arrow-right"></i> <i class="fa-solid fa-mobile-screen"></i></div>
+                        <div>
+                            <h3>Khoác áo mới cho chiếc Điện Thoại</h3>
+                            <p>Chức năng "gọi điện" trên smartphone ngày nay thậm chí chỉ chiếm 10% nhu cầu người dùng. Việc biến điện thoại thành một trung tâm giải trí (có kết hợp đặc điểm của TV, máy ảnh, ví tiền) là nhờ việc phá bỏ giới hạn tư duy cũ.</p>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="highlight-text mt-4">Sự đổi mới không đến từ việc làm tốt hơn thứ cũ.<br>Sự đổi mới đến từ việc làm điều hoàn toàn khác biệt!</h3>
+            </div>
+        </section>
+
+        <!-- 9. ỨNG DỤNG HỌC TẬP VÀ ĐẠI HỌC -->
+        <section id="application" class="section bg-light fade-in">
+            <div class="container text-center">
+                <h2 class="section-title">Ứng dụng tại Giảng đường Đại học <i class="fa-solid fa-graduation-cap title-icon"></i></h2>
+                <p class="subtitle-text mb-4">Sinh viên hoàn toàn có thể dùng phương pháp Đối Tượng Tiêu Điểm làm ưu thế cạnh tranh trong các hoạt động sau:</p>
+                <div class="grid-4">
+                    <div class="app-card card">
+                        <div class="app-icon"><i class="fa-solid fa-people-group"></i></div>
+                        <h4>Thảo Luận Nhóm</h4>
+                        <p>Khi cả nhóm bí Idea đề tài, hãy gõ 3 từ khóa ngẫu nhiên trên Wikipedia và ráp vào để tìm hướng làm bài không bị trùng lặp với nhóm khác.</p>
+                    </div>
+                    <div class="app-card card">
+                        <div class="app-icon"><i class="fa-solid fa-store"></i></div>
+                        <h4>Dự án Kinh doanh (Khởi nghiệp)</h4>
+                        <p>Kết hợp dịch vụ cốt lõi (Bán nước) cộng với một tính năng ngẫu nhiên (Ghép đôi Tinder) => Quán cafe xem bói bài Tarot hoặc hẹn hò ẩn danh.</p>
+                    </div>
+                    <div class="app-card card">
+                        <div class="app-icon"><i class="fa-solid fa-flask"></i></div>
+                        <h4>Nghiên cứu Khoa học</h4>
+                        <p>Áp dụng tư duy phân tích đa chiều bằng cách vay mượn framework mô hình của môn Triết học để làm bài tiểu luận môn Marketing.</p>
+                    </div>
+                    <div class="app-card card">
+                        <div class="app-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h4>Phát triển Kỹ năng Mềm</h4>
+                        <p>Cải thiện kỹ năng Thuyết trình bằng việc lấy yếu tố của "Một buổi hài kịch độc thoại" (Stand-up comedy) áp dụng vào thiết kế slide và ngôn ngữ hình thể.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. LỜI KHUYÊN THỰC HÀNH -->
+        <section id="tips" class="section fade-in">
+            <div class="container section-split">
+                <div class="split-image">
+                    <div class="tip-illustration">
+                        <i class="fa-solid fa-clipboard-check check-huge"></i>
+                    </div>
+                </div>
+                <div class="split-content">
+                    <h2 class="section-title">Lời Khuyên Thực Hành <i class="fa-solid fa-star title-icon"></i></h2>
+                    <ul class="benefit-list check-list">
+                        <li>
+                            <i class="fa-solid fa-check list-icon icon-green"></i>
+                            <div>
+                                <strong>Thử nghiệm Thật Nhiều</strong>
+                                <p>Sống với tư duy: "Số lượng bù chất lượng" ở bước lập ý.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check list-icon icon-green"></i>
+                            <div>
+                                <strong>Tôn trọng sự Bất Thường Ngẫu Nhiên</strong>
+                                <p>Chọn đối tượng càng "không dính líu gì" tới vấn đề thì ý tưởng sinh ra lại càng bùng nổ tốt nhất.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check list-icon icon-green"></i>
+                            <div>
+                                <strong>Ghi chép Mọi Thứ</strong>
+                                <p>Đừng để ý tưởng trôi tuột mất. Kể cả ý tưởng nghe có vẻ hoang tưởng nhất vẫn đáng giá ở bản thử nghiệm.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check list-icon icon-green"></i>
+                            <div>
+                                <strong>Thảo luận và Phản biện (Brainstorming)</strong>
+                                <p>Khi có ý tưởng rồi, mang qua lăng kính phản biện để đo tính khả thi, chi phí ngân sách và thời gian.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 11. FOOTER -->
+    <footer class="footer">
+        <div class="container text-center">
+            <div class="footer-icons mb-2">
+                <i class="fa-solid fa-lightbulb"></i>
+                <i class="fa-solid fa-infinity"></i>
+                <i class="fa-solid fa-rocket"></i>
+            </div>
+            <h3 class="footer-quote">"Sáng tạo không phải là tìm ra những chân trời mới, <br>mà là nhìn với đôi mắt mới."</h3>
+            <p class="footer-credit">Ngôn ngữ: Tiếng Việt | Giao diện: Web Sinh động | Nội dung: Phương pháp Học tập</p>
+            <p class="copyright">&copy; 2026 Hành trang Kỹ năng Mềm. Khơi nguồn đam mê sáng tạo.</p>
+        </div>
+    </footer>
+
+    <!-- Script JS -->
+    <script src="script.js"></script>
+</body>
+</html>
